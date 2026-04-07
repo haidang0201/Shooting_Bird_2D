@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CoverageReport scope="Summary">
+  <Summary>
+    <Generatedon>4/4/2026 - 8:07:44 AM</Generatedon>
+    <Parser>MultiReportParser (6x OpenCoverParser)</Parser>
+    <Assemblies>1</Assemblies>
+    <Classes>14</Classes>
+    <Files>14</Files>
+    <Coveredlines>311</Coveredlines>
+    <Uncoveredlines>88</Uncoveredlines>
+    <Coverablelines>399</Coverablelines>
+    <Totallines>724</Totallines>
+    <Linecoverage>77.9</Linecoverage>
+    <Coveredbranches>0</Coveredbranches>
+    <Totalbranches>0</Totalbranches>
+    <Coveredmethods>57</Coveredmethods>
+    <Totalmethods>70</Totalmethods>
+    <Methodcoverage>81.4</Methodcoverage>
+  </Summary>
+  <Coverage>
+    <Assembly name="Assembly-CSharp" classes="14" coverage="77.9" coveredlines="311" coverablelines="399" totallines="724" branchcoverage="" coveredbranches="0" totalbranches="0" coveredmethods="57" totalmethods="70" methodcoverage="81.4">
+      <Class name="AudioContrl" coverage="53" coveredlines="26" coverablelines="49" totallines="90" branchcoverage="" coveredbranches="0" totalbranches="0" coveredmethods="3" totalmethods="5" methodcoverage="60" />
+      <Class name="BGCtrl" coverage="100" coveredlines="16" coverablelines="16" totallines="30" branchcoverage="" coveredbranches="0" totalbranches="0" coveredmethods="3" totalmethods="3" methodcoverage="100" />
+      <Class name="Bird" coverage="94.4" coveredlines="34" coverablelines="36" totallines="60" branchcoverage="" coveredbranches="0" totalbranches="0" coveredmethods="7" totalmethods="7" methodcoverage="100" />
+      <Class name="CineController" coverage="60.6" coveredlines="20" coverablelines="33" totallines="65" branchcoverage="" coveredbranches="0" totalbranches="0" coveredmethods="6" totalmethods="6" methodcoverage="100" />
+      <Class name="Dialog" coverage="100" coveredlines="7" coverablelines="7" totallines="24" branchcoverage="" coveredbranches="0" totalbranches="0" coveredmethods="2" totalmethods="2" methodcoverage="100" />
+      <Class name="GameConst" coverage="100" coveredlines="1" coverablelines="1" totallines="8" branchcoverage="" coveredbranches="0" totalbranches="0" coveredmethods="1" totalmethods="1" methodcoverage="100" />
+      <Class name="GameGUIManager" coverage="72.3" coveredlines="47" coverablelines="65" totallines="102" branchcoverage="" coveredbranches="0" totalbranches="0" coveredmethods="7" totalmethods="12" methodcoverage="58.3" />
+      <Class name="GameManager" coverage="83.3" coveredlines="50" coverablelines="60" totallines="101" branchcoverage="" coveredbranches="0" totalbranches="0" coveredmethods="9" totalmethods="11" methodcoverage="81.8" />
+      <Class name="InputManager" coverage="100" coveredlines="15" coverablelines="15" totallines="33" branchcoverage="" coveredbranches="0" totalbranches="0" coveredmethods="5" totalmethods="5" methodcoverage="100" />
+      <Class name="Player" coverage="100" coveredlines="63" coverablelines="63" totallines="93" branchcoverage="" coveredbranches="0" totalbranches="0" coveredmethods="9" totalmethods="9" methodcoverage="100" />
+      <Class name="Prefs" coverage="12.5" coveredlines="1" coverablelines="8" totallines="24" branchcoverage="" coveredbranches="0" totalbranches="0" coveredmethods="1" totalmethods="2" methodcoverage="50" />
+      <Class name="Singleton[T]" coverage="83.7" coveredlines="31" coverablelines="37" totallines="67" branchcoverage="" coveredbranches="0" totalbranches="0" coveredmethods="4" totalmethods="4" methodcoverage="100" />
+      <Class name="TestA" coverage="0" coveredlines="0" coverablelines="3" totallines="11" branchcoverage="" coveredbranches="0" totalbranches="0" coveredmethods="0" totalmethods="1" methodcoverage="0" />
+      <Class name="TestB" coverage="0" coveredlines="0" coverablelines="6" totallines="16" branchcoverage="" coveredbranches="0" totalbranches="0" coveredmethods="0" totalmethods="2" methodcoverage="0" />
+    </Assembly>
+  </Coverage>
+</CoverageReport>

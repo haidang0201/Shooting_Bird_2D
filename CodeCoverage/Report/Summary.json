@@ -1,0 +1,37 @@
+{
+  "summary": {
+    "generatedon": "2026-04-04T01:07:44Z",
+    "parser": "MultiReportParser (6x OpenCoverParser)",
+    "assemblies": 1,
+    "classes": 14,
+    "files": 14,
+    "coveredlines": 311,
+    "uncoveredlines": 88,
+    "coverablelines": 399,
+    "totallines": 724,
+    "linecoverage": 77.9,
+    "coveredbranches": 0,
+    "totalbranches": 0,
+    "coveredmethods": 57,
+    "totalmethods": 70,
+    "methodcoverage": 81.4
+ },
+  "coverage": {
+    "assemblies": [
+      { "name": "Assembly-CSharp", "classes": 14, "coverage": 77.9, "coveredlines": 311, "coverablelines": 399, "totallines": 724, "branchcoverage": null, "coveredbranches": 0, "totalbranches": 0, "methodcoverage": 81.4, "coveredmethods": 57, "totalmethods": 70, "classesinassembly": [
+        { "name": "AudioContrl", "coverage": 53, "coveredlines": 26, "coverablelines": 49, "totallines": 90, "branchcoverage": null, "coveredbranches": 0, "totalbranches": 0, "methodcoverage": 60, "coveredmethods": 3, "totalmethods": 5 },
+        { "name": "BGCtrl", "coverage": 100, "coveredlines": 16, "coverablelines": 16, "totallines": 30, "branchcoverage": null, "coveredbranches": 0, "totalbranches": 0, "methodcoverage": 100, "coveredmethods": 3, "totalmethods": 3 },
+        { "name": "Bird", "coverage": 94.4, "coveredlines": 34, "coverablelines": 36, "totallines": 60, "branchcoverage": null, "coveredbranches": 0, "totalbranches": 0, "methodcoverage": 100, "coveredmethods": 7, "totalmethods": 7 },
+        { "name": "CineController", "coverage": 60.6, "coveredlines": 20, "coverablelines": 33, "totallines": 65, "branchcoverage": null, "coveredbranches": 0, "totalbranches": 0, "methodcoverage": 100, "coveredmethods": 6, "totalmethods": 6 },
+        { "name": "Dialog", "coverage": 100, "coveredlines": 7, "coverablelines": 7, "totallines": 24, "branchcoverage": null, "coveredbranches": 0, "totalbranches": 0, "methodcoverage": 100, "coveredmethods": 2, "totalmethods": 2 },
+        { "name": "GameConst", "coverage": 100, "coveredlines": 1, "coverablelines": 1, "totallines": 8, "branchcoverage": null, "coveredbranches": 0, "totalbranches": 0, "methodcoverage": 100, "coveredmethods": 1, "totalmethods": 1 },
+        { "name": "GameGUIManager", "coverage": 72.3, "coveredlines": 47, "coverablelines": 65, "totallines": 102, "branchcoverage": null, "coveredbranches": 0, "totalbranches": 0, "methodcoverage": 58.3, "coveredmethods": 7, "totalmethods": 12 },
+        { "name": "GameManager", "coverage": 83.3, "coveredlines": 50, "coverablelines": 60, "totallines": 101, "branchcoverage": null, "coveredbranches": 0, "totalbranches": 0, "methodcoverage": 81.8, "coveredmethods": 9, "totalmethods": 11 },
+        { "name": "InputManager", "coverage": 100, "coveredlines": 15, "coverablelines": 15, "totallines": 33, "branchcoverage": null, "coveredbranches": 0, "totalbranches": 0, "methodcoverage": 100, "coveredmethods": 5, "totalmethods": 5 },
+        { "name": "Player", "coverage": 100, "coveredlines": 63, "coverablelines": 63, "totallines": 93, "branchcoverage": null, "coveredbranches": 0, "totalbranches": 0, "methodcoverage": 100, "coveredmethods": 9, "totalmethods": 9 },
+        { "name": "Prefs", "coverage": 12.5, "coveredlines": 1, "coverablelines": 8, "totallines": 24, "branchcoverage": null, "coveredbranches": 0, "totalbranches": 0, "methodcoverage": 50, "coveredmethods": 1, "totalmethods": 2 },
+        { "name": "Singleton[T]", "coverage": 83.7, "coveredlines": 31, "coverablelines": 37, "totallines": 67, "branchcoverage": null, "coveredbranches": 0, "totalbranches": 0, "methodcoverage": 100, "coveredmethods": 4, "totalmethods": 4 },
+        { "name": "TestA", "coverage": 0, "coveredlines": 0, "coverablelines": 3, "totallines": 11, "branchcoverage": null, "coveredbranches": 0, "totalbranches": 0, "methodcoverage": 0, "coveredmethods": 0, "totalmethods": 1 },
+        { "name": "TestB", "coverage": 0, "coveredlines": 0, "coverablelines": 6, "totallines": 16, "branchcoverage": null, "coveredbranches": 0, "totalbranches": 0, "methodcoverage": 0, "coveredmethods": 0, "totalmethods": 2 } ] } ]
+  }
+}

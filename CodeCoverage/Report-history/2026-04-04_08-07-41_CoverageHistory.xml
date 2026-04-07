@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<coverage version="1.0" date="2026-04-04_08-07-41" tag="">
+  <assembly name="Assembly-CSharp">
+    <class name="AudioContrl" coveredlines="26" coverablelines="49" totallines="90" coveredbranches="0" totalbranches="0" />
+    <class name="BGCtrl" coveredlines="16" coverablelines="16" totallines="30" coveredbranches="0" totalbranches="0" />
+    <class name="Bird" coveredlines="34" coverablelines="36" totallines="60" coveredbranches="0" totalbranches="0" />
+    <class name="CineController" coveredlines="20" coverablelines="33" totallines="65" coveredbranches="0" totalbranches="0" />
+    <class name="Dialog" coveredlines="7" coverablelines="7" totallines="24" coveredbranches="0" totalbranches="0" />
+    <class name="GameConst" coveredlines="1" coverablelines="1" totallines="8" coveredbranches="0" totalbranches="0" />
+    <class name="GameGUIManager" coveredlines="47" coverablelines="65" totallines="102" coveredbranches="0" totalbranches="0" />
+    <class name="GameManager" coveredlines="50" coverablelines="60" totallines="101" coveredbranches="0" totalbranches="0" />
+    <class name="InputManager" coveredlines="15" coverablelines="15" totallines="33" coveredbranches="0" totalbranches="0" />
+    <class name="Player" coveredlines="63" coverablelines="63" totallines="93" coveredbranches="0" totalbranches="0" />
+    <class name="Prefs" coveredlines="1" coverablelines="8" totallines="24" coveredbranches="0" totalbranches="0" />
+    <class name="Singleton[T]" coveredlines="31" coverablelines="37" totallines="67" coveredbranches="0" totalbranches="0" />
+    <class name="TestA" coveredlines="0" coverablelines="3" totallines="11" coveredbranches="0" totalbranches="0" />
+    <class name="TestB" coveredlines="0" coverablelines="6" totallines="16" coveredbranches="0" totalbranches="0" />
+  </assembly>
+</coverage>
